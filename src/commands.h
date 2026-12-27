@@ -10,5 +10,6 @@ typedef enum __command {
 } command;
 
 command parse_command(char *str);
+void pwd(void);
 
 #endif

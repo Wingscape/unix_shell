@@ -25,10 +25,13 @@ int main(void) {
         // adapter layer (parse_command)
         switch (parse_command(buff)) {
             // inner layer
+            case PWD:
+                pwd();
+                break;
             case EXIT:
                 exit(0);
             default:
-                printf("what the hell?\n");
+                fprintf(stderr, "command not found: %s\n", buff);
                 break;
         }
     }

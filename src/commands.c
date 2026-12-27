@@ -1,3 +1,5 @@
+#include <stdio.h>
+#include <unistd.h>
 #include <string.h>
 #include "common.h"
 #include "commands.h"
@@ -11,4 +13,10 @@ command parse_command(char *str) {
     if (strcmp(new_str, "cd") == 0) state_cmd = CD;
     if (strcmp(new_str, "wait") == 0) state_cmd = WAIT;
     return state_cmd;
+}
+
+void pwd(void) {
+    char buff[100];
+    getcwd(buff, sizeof(buff));
+    printf("%s\n", buff);
 }
