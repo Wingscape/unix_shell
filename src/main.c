@@ -28,6 +28,9 @@ int main(void) {
             case PWD:
                 pwd();
                 break;
+            case CD:
+
+                break;
             case EXIT:
                 exit(0);
             default:
